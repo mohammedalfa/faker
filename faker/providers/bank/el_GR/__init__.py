@@ -1,28 +1,42 @@
 from .. import Provider as BankProvider
 
+# Banks from: https://thebanks.eu/banks-by-country/Greece
 
 class Provider(BankProvider):
-    """Implement bank provider for ``el_GR`` locale."""
-
-    bban_format = "#######################"
-    country_code = "GR"
-
-    # Major GR banks (with a head office in Greece)
-    # Source:
-    # - https://www.bankofgreece.gr/en/main-tasks/supervision/supervised-institutions
-    # Last verified: January 2026
     banks = (
+        "ABN AMRO Bank",
         "Aegean Baltic Bank",
         "Alpha Bank",
-        "Credia Bank",
+        "Bank of America Europe",
+        "Bank of China",
+        "Bank of Greece",
+        "Bank Saderat Iran",
+        "BFF Bank",
+        "BMW Austria Bank",
+        "BNP Paribas",
+        "CA Auto Bank",
+        "Citibank Europe",
+        "Cooperative Bank of Chania",
+        "Cooperative Bank of Epirus",
+        "Cooperative Bank of Karditsa",
+        "Cooperative Bank of Thessaly",
+        "CrediaBank",
+        "Deutsche Bank",
+        "EFG Bank",
         "Eurobank",
+        "Goldman Sachs Bank Europe",
+        "Hamburg Commercial Bank",
+        "J.P. Morgan",
+        "National Bank of Greece",
         "Optima Bank",
-        "SNAPPI",
+        "Pancretan Cooperative Bank",
+        "Piraeus Bank",
+        "ProCredit Bank",
+        "Santander Consumer Finance",
+        "Saxo Bank",
+        "Snappi",
+        "T.C. Ziraat Bankasi",
+        "TBI Bank",
         "Vivabank",
-        "Εθνική Τράπεζα",
-        "Συνεταιριστική Τράπεζα Θεσσαλίας",
-        "Συνεταιριστική Τράπεζα Καρδίτσας",
-        "Συνεταιριστική Τράπεζα Χανίων",
-        "Τράπεζα Ηπείρου",
-        "Τράπεζα Πειραιώς",
+        "Volkswagen Bank",
     )
